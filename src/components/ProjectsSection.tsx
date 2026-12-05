@@ -10,7 +10,6 @@ export function ProjectsSection() {
       code: "PROJECT 01",
       title: "LeftOver",
       year: "2025",
-      badge: "Garuda Hacks 6.0 Finalist",
       description: "Web platform built during Garuda Hacks 6.0 to connect surplus food donors with communities in need across Indonesia. Built with React and Firebase, placing as a international finalist among 400+ participants.",
       image: "Logo.webp",
       width: 600,
@@ -22,7 +21,6 @@ export function ProjectsSection() {
       code: "PROJECT 02",
       title: "Energon Bintang Mulia",
       year: "2025",
-      badge: "Client Project",
       description: "Company website for a dental equipment supplier in Indonesia. Built with React and Tailwind CSS, focusing on fast load times, clear catalog presentation, and search indexing.",
       image: "energon.webp",
       width: 1000,
@@ -34,7 +32,6 @@ export function ProjectsSection() {
       code: "PROJECT 03",
       title: "The Forgotten Chronicle",
       year: "2025",
-      badge: "Web Simulation Game",
       description: "Medieval life simulation web game featuring inventory management, farming loops, and character progression. Uses React with Firebase for data persistence.",
       image: "game.webp",
       width: 1000,
@@ -46,13 +43,24 @@ export function ProjectsSection() {
       code: "PROJECT 04",
       title: "UMN Radioactive 2025",
       year: "2025",
-      badge: "Competition Platform",
       description: "Official festival website for UMN Radio's annual competition, handling nationwide participant registration and rulebook delivery for podcast and radio categories.",
       image: "radioactive.webp",
       width: 1000,
       height: 562,
       tags: ["React", "Tailwind CSS"],
       link: "https://radioactiveumn2025.com/"
+    },
+    {
+
+      code: "PROJECT 05",
+      title: "BisiGo",
+      year: "2026",
+      description: "Web Application that i built for Horizon 2026 Web Development Competition, BisiGo is a platform for users to learn BISINDO (Indonesian Sign Language) through interactive lessons with real-time camera feedback. Built with React, Tailwind, and computer vision model from PATULI (Pahlawan Tuli)",
+      image: "bisigo.webp",
+      width: 1000,
+      height: 562,
+      tags: ["React", "Tailwind CSS"],
+      link: "https://bisigo.vercel.app/"
     },
   ];
 
@@ -142,7 +150,6 @@ export function ProjectsSection() {
                       <span className="opacity-40">·</span>
                       <span>{project.year}</span>
                     </div>
-                    <span className="text-[10px] text-emerald-500 font-semibold uppercase tracking-wider">{project.badge}</span>
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-12 items-stretch">
